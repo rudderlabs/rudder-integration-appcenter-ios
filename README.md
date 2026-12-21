@@ -19,8 +19,15 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add App Center as destination from Rudder Dashboard and add the app secret key.
 
-2. Rudder-AppCenter is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
+2. Rudder-AppCenter is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-appcenter-ios` and add the `Rudder-AppCenter` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-appcenter-ios", from: "1.2.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-AppCenter is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
 pod 'Rudder-AppCenter'
